@@ -1,4 +1,5 @@
-**# To-do-List Application**
+**# To-Do List App**
+
 
 A simple and intuitive to-do list application to help you stay organized and manage your tasks effectively.
 
